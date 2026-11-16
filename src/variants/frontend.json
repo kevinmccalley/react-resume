@@ -87,7 +87,7 @@
         },
         {
           "type": "markdownListitem",
-          "text": "• **Test-gated delivery:** AI-assisted development (Claude Code) with **Vitest** and **Playwright + axe-core** suites deciding what ships."
+          "text": "• **Test-gated delivery:** AI-assisted development (Claude Code to build, OpenAI Codex to review) with **Vitest** and **Playwright + axe-core** suites deciding what ships."
         },
         {
           "type": "markdownListitem",

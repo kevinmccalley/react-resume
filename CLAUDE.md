@@ -5,7 +5,7 @@ It's kept in the repository on purpose, to show how the project is developed wit
 
 ## What this is
 Kevin McCalley's interactive résumé: a React app with themes, role-specific variants and
-in-browser PDF export. Live at https://react-resume-kdm2026.vercel.app
+in-browser PDF export. Live at https://kevinmccalley.com
 
 ## Stack
 - React + Vite (JavaScript/JSX)

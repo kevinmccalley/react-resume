@@ -32,7 +32,7 @@ Remote | 2025 - Present
 - Built Groundswell's internationalization (i18n) layer from scratch: five locales (English, Spanish, French, Brazilian and European Portuguese), ~670 keys each, loaded on demand with English fallback; locale detection from URL, saved preference, and browser; server and client rendering kept in sync via cookie; hreflang for multilingual SEO; per-language blog content in the Sanity CMS.
 - Built token-based design systems and clickable prototypes in Penpot, kept synchronized with production code; equally at home in Figma.
 - Launched Design Code Ship (designcodeship.com), an independent studio that makes React and AI-built apps launch-ready (security, accessibility, performance), with fixed-price WCAG 2.2 AA audits and white-label React work for agencies. Designed and built the site, plus a public teardown of an AI-built booking app.
-- Test-gated delivery: AI-assisted development (Claude Code) with Vitest and Playwright + axe-core suites deciding what ships.
+- Test-gated delivery: AI-assisted development (Claude Code to build, OpenAI Codex to review) with Vitest and Playwright + axe-core suites deciding what ships.
 - Stack: React, TypeScript, Next.js, Tailwind CSS, Hono, Node.js, PostgreSQL / Drizzle, Vercel.
 
 ### 365 Retail Markets / FullCount - Senior UI/UX Designer & React Developer
@@ -67,7 +67,7 @@ Remote | 2020 - 2022
 - Testing: Vitest, Testing Library, Playwright
 - Back End & Data: PostgreSQL (Neon), Drizzle ORM, SQLite, REST API design, background jobs and scheduled tasks
 - Platform & Tooling: Vercel, Railway, Docker, Git, Vite, npm / pnpm, Stripe, Clerk / OAuth, Postman, Jira, Confluence
-- AI Tooling: Claude Code, Anthropic API (Claude) in production features, AI-driven design iteration (Figma or Penpot via MCP)
+- AI Tooling: Claude Code, OpenAI Codex (code review), Anthropic API (Claude) in production features, AI-driven design iteration (Figma or Penpot via MCP)
 - Ways of working: Agile, technical writing
 
 ---

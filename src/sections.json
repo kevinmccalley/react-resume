@@ -40,7 +40,7 @@
     "content": [
       {
         "type": "markdown",
-        "text": "AI-native product development using **Claude Code** and **MCP-connected tooling**. I use AI-assisted development extensively while retaining architectural ownership, code review, testing, and production accountability."
+        "text": "AI-native product development using **Claude Code** to build, **OpenAI Codex** to review, and **MCP-connected tooling**. I use AI-assisted development extensively while retaining architectural ownership, code review, testing, and production accountability."
       },
       {
         "type": "markdownListitem",
@@ -48,7 +48,7 @@
       },
       {
         "type": "markdownListitem",
-        "text": "• **Agentic coding with gates:** every build runs in Claude Code against a scoped checklist, and test suites (**Vitest**, **Playwright + axe-core**) decide what ships — not the model."
+        "text": "• **Agentic coding with gates:** every build runs in Claude Code against a scoped checklist, **Codex** reviews the changes as an independent second model, and test suites (**Vitest**, **Playwright + axe-core**) decide what ships — not the model."
       },
       {
         "type": "markdownListitem",
@@ -75,7 +75,7 @@
       },
       {
         "type": "markdownListitem",
-        "text": "• **AI Applications & Tooling:** Anthropic API (Claude) in production features; Claude Code in daily use for scaffolding, refactoring, and review, plus AI-driven design iteration in Figma or Penpot via MCP — I own the architecture and every line that ships"
+        "text": "• **AI Applications & Tooling:** Anthropic API (Claude) in production features; Claude Code in daily use for scaffolding and refactoring, OpenAI Codex for independent code review, plus AI-driven design iteration in Figma or Penpot via MCP — I own the architecture and every line that ships"
       },
       {
         "type": "markdownListitem",
@@ -116,6 +116,10 @@
       {
         "type": "markdownListitem",
         "text": "• **The work is specified, not just prompted.** Every build runs against an explicit artifact — a scoped checklist of what finished means for each piece — so progress stays legible and honest about what is actually done."
+      },
+      {
+        "type": "markdownListitem",
+        "text": "• **A second model checks the first.** Claude Code builds; **OpenAI Codex** reviews the changes independently before I do, so one model's blind spots get a second look from another. The tests and my own review still have the final word."
       },
       {
         "type": "markdownListitem",
@@ -283,7 +287,7 @@
       },
       {
         "type": "markdownListitem",
-        "text": "• **Adopted AI-assisted development** (Claude Code) to compress delivery time while keeping architectural decisions and code review in-house."
+        "text": "• **Adopted AI-assisted development** (Claude Code to build, OpenAI Codex to review) to compress delivery time while keeping architectural decisions and code review in-house."
       },
       {
         "type": "markdownListitem",
@@ -499,7 +503,7 @@
       },
       {
         "type": "markdownListitem",
-        "text": "• **Editor & terminal:** most of a build now runs through **Claude Code** in the terminal; **VS Code** for everything else. Windows 10, with **PowerShell** and **Git Bash** side by side and **Node** managed by nvm."
+        "text": "• **Editor & terminal:** most of a build now runs through **Claude Code** in the terminal, with **OpenAI Codex** reviewing the changes; **VS Code** for everything else. Windows 10, with **PowerShell** and **Git Bash** side by side and **Node** managed by nvm."
       },
       {
         "type": "markdownListitem",
@@ -578,7 +582,7 @@
       },
       {
         "type": "markdownListitem",
-        "text": "• **Built:** in dialogue with Claude Code against a checklist — the process the *How I Work* section describes."
+        "text": "• **Built:** in dialogue with Claude Code against a checklist, with Codex reviewing — the process the *How I Work* section describes."
       },
       {
         "type": "markdownListitem",

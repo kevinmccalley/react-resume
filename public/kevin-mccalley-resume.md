@@ -23,10 +23,10 @@ Specialized second track in accessibility engineering: built and operates Access
 
 ## AI Engineering
 
-AI-native product development using Claude Code and MCP-connected tooling. I use AI-assisted development extensively while retaining architectural ownership, code review, testing, and production accountability.
+AI-native product development using Claude Code to build, OpenAI Codex to review, and MCP-connected tooling. I use AI-assisted development extensively while retaining architectural ownership, code review, testing, and production accountability.
 
 - AI in the product, not just the workflow: AccessBridge uses the Anthropic API in production to explain each accessibility violation in plain English and write a copy-paste code fix.
-- Agentic coding with gates: every build runs in Claude Code against a scoped checklist, and test suites (Vitest, Playwright + axe-core) decide what ships — not the model.
+- Agentic coding with gates: every build runs in Claude Code against a scoped checklist, Codex reviews the changes as an independent second model, and test suites (Vitest, Playwright + axe-core) decide what ships — not the model.
 - AI-in-the-loop design: a design tool connected to Claude via MCP, producing token-based design systems and clickable prototypes that stay synchronized with production code. Runs in self-hosted Penpot (Docker) on own products; the same workflow applies through Figma's MCP server.
 
 ---
@@ -35,7 +35,7 @@ AI-native product development using Claude Code and MCP-connected tooling. I use
 
 - Languages & Frameworks: React, Redux, TypeScript, JavaScript (ES6+), Node.js, HTML5, CSS3, SCSS, Next.js, Hono, Express
 - Back End & Data: PostgreSQL (Neon), Drizzle ORM, SQLite, REST API design, background jobs and scheduled tasks
-- AI Applications & Tooling: Anthropic API (Claude) in production features, Claude Code, AI-driven design iteration (Figma or Penpot via MCP)
+- AI Applications & Tooling: Anthropic API (Claude) in production features, Claude Code, OpenAI Codex (code review), AI-driven design iteration (Figma or Penpot via MCP)
 - Platform & Tooling: Vercel, Railway, Docker, Git, Vite, npm / pnpm, Stripe, Clerk / OAuth, Postman, Jira, Confluence
 - Accessibility Engineering: WCAG 2.1 AA / AAA, Section 508, ADA, automated auditing with axe-core + Playwright
 - Internationalization: i18n / l10n, custom locale systems in Next.js (5 locales) and React (9 locales), locale detection, server + client rendering, multilingual SEO (hreflang)
@@ -55,7 +55,7 @@ Remote | 2025 - Present
 - Shipped Groundswell (groundswell.surf), a global surf-forecasting service, as a live subscription product, alongside several smaller tools, each maintained in production.
 - Built Groundswell's internationalization (i18n) layer from scratch: five locales (English, Spanish, French, Brazilian and European Portuguese), ~670 keys each, loaded on demand with English fallback; locale detection from URL, saved preference, and browser; server and client rendering kept in sync via cookie; hreflang for multilingual SEO; per-language blog content in the Sanity CMS.
 - Launched Design Code Ship (designcodeship.com), an independent studio for launch-readiness work: fixed-price MVP rescue for React and AI-built apps (security, accessibility, performance), WCAG 2.2 AA audits with plain-language reports and draft accessibility statements, and white-label React development for agencies. Designed and built the site, plus a public teardown of an AI-built booking app.
-- Adopted AI-assisted development (Claude Code) to compress delivery time while keeping architectural decisions and code review in-house.
+- Adopted AI-assisted development (Claude Code to build, OpenAI Codex to review) to compress delivery time while keeping architectural decisions and code review in-house.
 - Stack: React, TypeScript, Next.js, Hono, Node.js, PostgreSQL / Drizzle, Stripe, Clerk, Vercel, Railway.
 
 ### 365 Retail Markets / FullCount - Senior UI/UX Designer & React Developer
