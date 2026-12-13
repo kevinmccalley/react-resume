@@ -228,9 +228,9 @@ describe("ResumePDF parseMarkdown", () => {
       "href",
       "https://www.linkedin.com/in/kevin-mccalley"
     );
-    expect(screen.getByText("kevinmccalley@proton.me")).toHaveAttribute(
+    expect(screen.getByText("kevin@designcodeship.com")).toHaveAttribute(
       "href",
-      "mailto:kevinmccalley@proton.me"
+      "mailto:kevin@designcodeship.com"
     );
     // The header replaces a separate Contact section.
     expect(screen.queryByText("Contact")).not.toBeInTheDocument();

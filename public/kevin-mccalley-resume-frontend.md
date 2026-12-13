@@ -5,7 +5,7 @@ Senior Front-End & Design Engineer
 React · TypeScript · Design Systems · Accessibility (WCAG / Section 508)
 
 - Location: Portugal — remote, European or US hours
-- Email: kevinmccalley@proton.me
+- Email: kevin@designcodeship.com
 - LinkedIn: linkedin.com/in/kevin-mccalley
 - GitHub: github.com/kevinmccalley
 - Portfolio: kevinmccalley.com/frontend

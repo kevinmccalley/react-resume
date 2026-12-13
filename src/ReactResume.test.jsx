@@ -295,7 +295,7 @@ describe("ReactResume", () => {
     await navigateTo(user, "Contact");
     await waitFor(() => {
       expect(screen.getByLabelText(/name/i)).toBeInTheDocument();
-      expect(screen.getByText("kevinmccalley@proton.me")).toBeInTheDocument();
+      expect(screen.getByText("kevin@designcodeship.com")).toBeInTheDocument();
       expect(screen.getByText("kevin-mccalley")).toBeInTheDocument();
       const md = screen.getByText(/plain-text \/ markdown version/i);
       expect(md).toHaveAttribute("href", "/kevin-mccalley-resume.md");

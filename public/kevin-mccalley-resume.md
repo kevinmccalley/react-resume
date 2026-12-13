@@ -6,7 +6,7 @@ React · TypeScript · AI Applications · Node.js · PostgreSQL
 
 - Location: Portugal — remote, US business hours
 - Availability: Remote roles with US companies that hire internationally
-- Email: kevinmccalley@proton.me
+- Email: kevin@designcodeship.com
 - LinkedIn: linkedin.com/in/kevin-mccalley
 - GitHub: github.com/kevinmccalley
 - Portfolio: kevinmccalley.com
